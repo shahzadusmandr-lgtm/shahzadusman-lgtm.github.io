@@ -1,0 +1,146 @@
+2) resume.html (Resume + photo + download link)
+html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Usman Shahzad — Resume</title>
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;background:#f2f6f9;margin:0;color:#111}
+    .container{max-width:900px;margin:22px auto;padding:18px}
+    .header{background:#fff;padding:18px;border-radius:10px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 6px 18px rgba(20,30,40,0.05)}
+    .profile{display:flex;gap:16px;align-items:center}
+    .avatar{width:88px;height:88px;border-radius:8px;object-fit:cover;background:#eee}
+    h1{margin:0;font-size:1.4rem}
+    .sub{color:#0a66c2;font-weight:700}
+    .card{background:#fff;margin-top:14px;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(20,30,40,0.05)}
+    h2{margin:0 0 8px;color:#0a66c2}
+    p,li{color:#333}
+    ul{margin:6px 0 0 18px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media (max-width:720px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="profile">
+        <!-- Replace assets/photo.jpg with your photo. If no photo, place a photo.jpg file and it will show -->
+        <img src="assets/photo.jpg" alt="Photo of Usman Shahzad" class="avatar" onerror="this.style.display='none'">
+        <div>
+          <h1>Usman Shahzad</h1>
+          <div class="sub">Laboratory & Computer Lab Specialist • Teacher</div>
+          <div style="margin-top:6px"><a href="assets/resume.pdf" download style="color:#0a66c2;text-decoration:none;font-weight:700">Download PDF CV</a></div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html" style="text-decoration:none;color:#0a66c2;font-weight:700">Home</a>
+      </nav>
+    </header>
+
+    <section class="card" aria-labelledby="profile">
+      <h2 id="profile">Profile</h2>
+      <p>Experienced educator with extensive background in lab management, computer lab maintenance, and classroom instruction across secondary and matric levels. Strong technical skills with MS Office, computer hardware, and lab practical coordination.</p>
+    </section>
+
+    <section class="card grid" aria-labelledby="experience">
+      <div>
+        <h2 id="experience">Professional Experience</h2>
+        <h3 style="margin:8px 0 4px">Shezan International LTD — Store Supervisor</h3>
+        <p style="margin:0 0 6px;color:#666">February 2018 – April 2019</p>
+        <p>Recorded raw materials received by the factory and issued materials to various departments per requirements.</p>
+
+        <h3 style="margin:10px 0 4px">Usman Public School System — Laboratory & Computer Lab Assistant / Teacher</h3>
+        <p style="margin:0 0 6px;color:#666">Aug 1997 – January 2018 (various roles between 1997–2018)</p>
+        <ul>
+          <li>Organized practical sessions for classes IX–XI across Chemistry, Biology, Physics, Botany & Zoology.</li>
+          <li>Managed and maintained Computer Lab for classes IV–IX.</li>
+          <li>Taught Computer Studies for classes VII & VIII.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Teaching & Tuitions</h2>
+        <p>1993 – Present: Private tuitions for Class VI to Matric — Mathematics, Physics, Chemistry, Biology, Computer Studies & English.</p>
+        <p>2005 – Present: Private tuitions for Grade VI to O' Level — Mathematics, Science, Chemistry, Biology, Accounting, Add Maths.</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul>
+        <li>B.Com — Karachi University</li>
+        <li>Intermediate (Pre-Engineering) — Board of Intermediate Education Karachi</li>
+        <li>Metric — Board of Secondary Education Karachi</li>
+      </ul>
+    </section>
+
+    <section class="card grid" aria-labelledby="skills">
+      <div>
+        <h2 id="skills">Skills</h2>
+        <ul>
+          <li>MS Office (Word, Excel, PowerPoint, Access)</li>
+          <li>MS FrontPage, CorelDRAW</li>
+          <li>Computer hardware diagnostics & repair</li>
+          <li>Urdu & Sindhi typing (InPage), Freehand</li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 id="languages">Languages & Personal Info</h2>
+        <p><strong>Languages:</strong> Urdu, English, Sindhi, Punjabi</p>
+        <p><strong>Father's Name:</strong> Muhammad Nauman (Late)</p>
+        <p><strong>Date of Birth:</strong> 26/11/1977</p>
+        <p><strong>Marital Status:</strong> Married — 2 daughters & 1 son</p>
+        <p><strong>Contact:</strong> <a href="tel:+923343889508">0334-3889508</a>, <a href="tel:+923118217258">0311-8217258</a></p>
+        <p><strong>Email:</strong> <a href="mailto:usmanshahzad0001@gmail.com">usmanshahzad0001@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer style="text-align:center;color:#666;margin-top:12px">
+      <small>Address: House # 1/121, Commercial Area, Drigh Colony, Shah Faisal Town, Karachi</small>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+3) Assets placeholders
+- Create site/assets/ and place your files:
+  - assets/photo.jpg — replace the headshot (optional). If missing, the <img> will hide.
+  - assets/resume.pdf — your downloadable PDF (rename to this filename or update links).
+  - assets/project1.jpg, project2.jpg, project3.jpg, project4.jpg — portfolio images. Use large images (1200px wide) for the lightbox but thumbnails are used for grid.
+
+4) Connecting the Contact Form — 3 quick options
+
+Option A — Formspree (no server)
+- Create a free Formspree account (https://formspree.io). Create a form to get an endpoint like:
+  https://formspree.io/f/your_form_id
+- Replace endpoint in index.html script:
+  const endpoint = 'https://formspree.io/f/your_form_id';
+- Formspree accepts POST JSON or URL-encoded. It will forward submissions to your email.
+
+Option B — Netlify Forms (if deploying to Netlify) — no JS needed
+- Add attributes to form: <form name="contact" netlify>
+- Deploy to Netlify; submissions appear in Netlify dashboard.
+- See Netlify docs for spam protection and autoresponders.
+
+Option C — Your own server endpoint
+- Create /api/contact on your server that accepts POST JSON and sends an email (using SendGrid, Mailgun, nodemailer, etc.)
+- The included fetch sends JSON: { name, email, subject, message }.
+
+Important: Replace the placeholder endpoint URL in index.html before going live.
+
+5) Accessibility & Print
+- Lightbox supports keyboard navigation (Esc, arrows).
+- All images have alt attributes — replace alt text as needed.
+- Resume has a direct Download link for resume.pdf.
+
+6) Want me to:
+- Generate a neutral professional avatar image to place at assets/photo.jpg? (I can create one.)
+- Produce the actual resume.pdf from resume.html? (I can generate a styled PDF and provide it as a downloadable file.)
+- Make the contact form compatible specifically with Formspree / Netlify or provide a small Node/Express example endpoint?
+
+Tell me which of those (avatar, PDF generation, or server code) you want next and I’ll produce it.
